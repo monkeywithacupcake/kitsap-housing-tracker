@@ -1,0 +1,63 @@
+# Refreshes the permit data every morning, commits it, and deploys the site to GitHub Pages.
+# One-time setup: repo Settings -> Pages -> Source: "GitHub Actions".
+name: Refresh data and deploy
+
+on:
+  schedule:
+    - cron: "15 13 * * *"   # daily, ~5–6 am Pacific
+  workflow_dispatch: {}      # "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # commit refreshed data
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Skipped on code pushes so a deploy doesn't wait on the county servers.
+      - name: Fetch permit data
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch_county.py
+
+      - name: Commit refreshed data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/projects.json data/city_limits.geojson data/poulsbo_seen.json data/review.csv
+          git diff --cached --quiet || git commit -m "Refresh permit data $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp index.html app.js style.css _site/
+          cp data/projects.json data/city_limits.geojson _site/data/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

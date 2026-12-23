@@ -1,0 +1,588 @@
+{
+ "P-05-18-17-02": {
+  "case": {
+   "number": "P-05-18-17-02",
+   "name": "Vanaheimr Old Police Station",
+   "type": "Site Plan Review",
+   "status": "NOD ISSUED",
+   "description": "Vanaheimr Apartment Mixed Use Building proposal is for the development of retail space of approximately 2,000 square feet on the main floor. Twenty-five residential units on the second and third floors.  Thirty-five parking spaces will be provided for the needs of both the retail establishment and the residential units.  Rooftop amenities will be provided for building occupants.  The site is affected by Shoreline Jurisdiction buffer and setbacks requiring public access, limiting height, restricting density and land use permitted.  Approximately 2,575 square feet will be dedicated to public access for water enjoyment.  The Ordinary High Water Mark (OHWM) has been delineated by Department of Ecology and surveyed by the applicant.",
+   "parcel": "232601-2-236-2000",
+   "address": "367 NE HOSTMARK ST",
+   "submitted": "2017-05-18",
+   "approved": null,
+   "issued": null,
+   "lat": 47.73294,
+   "lng": -122.6447,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/3b0040d3-c712-47d0-ae29-a7770150c8bf?_conv=1",
+   "location": "NE Hostmark St",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-09-05-19-01": {
+  "case": {
+   "number": "P-09-05-19-01",
+   "name": "Oslo Bay Apartments (Edward Rose)",
+   "type": "Site Plan Review",
+   "status": "OPEN",
+   "description": "Oslo Bay Apartments includes 13 buildings with two different building types and a Club House at the intersection of SR 305 and Bond Road with development of Vetter Road and connection to Viking Avenue.  Maximum units 464.",
+   "parcel": "112601-3-008-2008",
+   "address": null,
+   "submitted": "2019-09-05",
+   "approved": null,
+   "issued": null,
+   "lat": 47.75549,
+   "lng": -122.6464
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-26-26-03": {
+  "case": {
+   "number": "P-06-26-26-03",
+   "name": null,
+   "type": "Minor Site Plan Review",
+   "status": "OPEN",
+   "description": "",
+   "parcel": "142601-3-081-2005",
+   "address": "19950 7TH AVE NE",
+   "submitted": "2026-06-26",
+   "approved": null,
+   "issued": null,
+   "lat": 47.74403,
+   "lng": -122.6395
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-16-21-01": {
+  "case": {
+   "number": "P-12-16-21-01",
+   "name": "Lincoln Cottages PRD",
+   "type": "PRD",
+   "status": "APPROVED",
+   "description": "21-lot single-family subdivision with open space, amenities, roads, utilities, and stormwater",
+   "parcel": "142601-4-020-2007",
+   "address": "1431 NE LINCOLN RD",
+   "submitted": "2021-12-16",
+   "approved": "2022-08-05",
+   "issued": null,
+   "lat": 47.73757,
+   "lng": -122.6305,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/57a27750-6774-4fd1-af5c-ae00011d93a1?_conv=1",
+   "location": "NE Lincoln Rd",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-11-10-26-03": {
+  "case": {
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
+   "name": "Viking Townhones Site Plan Review and Unit Lot Subdivision",
+   "parcel": "102601-4-024-2007",
+   "step": "Counter complete, under review.",
+   "type": "Site Plan Review, Unit Lot Subdivision and SEPA",
+   "pageStage": "applied",
+   "number": "P-11-10-26-03"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-30-25-01": {
+  "case": {
+   "number": "P-12-30-25-01",
+   "name": "Kitsap Gastro and Liver Clinic SPR and Design Review",
+   "type": "Site Plan Review",
+   "status": "APPROVED",
+   "description": "Site Plan and Design for a 7500sqft medical building.",
+   "parcel": "102601-2-057-2001",
+   "address": null,
+   "submitted": "2025-12-30",
+   "approved": "2026-05-08",
+   "issued": null,
+   "lat": 47.76314,
+   "lng": -122.6625,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/f6cdd447-7fb1-43b5-b677-b3c30183e788?_conv=1",
+   "location": "Reliance St/Quickstep Ct",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-10-28-19-02": {
+  "case": {
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/f204426f-bb6f-444f-ba14-aaf4016eb195?_conv=1",
+   "name": "Fernwood II",
+   "location": "10th Avenue NE",
+   "type": "Site Plan Review",
+   "pageStage": "approved",
+   "number": "P-10-28-19-02"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-11-04-25-02": {
+  "case": {
+   "number": "P-11-04-25-02",
+   "name": "Cedar View at Glennwood Planned Residential Development",
+   "type": "PRD/Preliminary Plat",
+   "status": "OPEN",
+   "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
+   "parcel": "102601-2-017-2000",
+   "address": null,
+   "submitted": "2025-11-04",
+   "approved": null,
+   "issued": null,
+   "lat": 47.7658,
+   "lng": -122.6672,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
+   "location": "NW Swenson Ct.",
+   "pageStage": "approved"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-06-22-02": {
+  "case": {
+   "number": "P-12-06-22-02",
+   "name": "The Plateau at Liberty Bay Planned Residential Development",
+   "type": "Planned Residential Development/Plat",
+   "status": "APPROVED",
+   "description": "The project proposes to construct 63 single family lots with associated roadways, utilities, and open space. Storm water will be managed using an infiltration pond and detention vault. Roadways will provide primary access to the development via Viking Avenue and secondary emergency vehicle access to Liberty Road. Additionally, roadways are stubbed to the north, west, and south for future extension per the City's transportation comprehensive plan. Provided open space includes active recreation, passive recreation, and vegetated open space, as well as protected critical areas and their buffers.",
+   "parcel": "152601-3-023-2005",
+   "address": "19313 VIKING AVE NW",
+   "submitted": "2022-12-06",
+   "approved": "2024-06-21",
+   "issued": null,
+   "lat": 47.73923,
+   "lng": -122.6638,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/2413ce66-3f2f-40e3-bffd-af6301670ec2?_conv=1",
+   "location": "Viking Ave South",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-22-21-01": {
+  "case": {
+   "number": "P-12-22-21-01",
+   "name": "Westry Village Townhome Apartments",
+   "type": "Site Plan Review",
+   "status": "CLOSED",
+   "description": "66 attached townhome apartments with landscaping and amenities, tree retention, access roadw, sidewalks, utilities and stormwater.",
+   "parcel": "102601-2-066-2000",
+   "address": null,
+   "submitted": "2021-12-22",
+   "approved": "2022-08-02",
+   "issued": "2022-08-04",
+   "lat": 47.76095,
+   "lng": -122.6646,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/c0e6a1ef-35c3-485d-a7ad-ae06016bd992?_conv=1",
+   "location": "College Marketplace",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-09-10-25-01": {
+  "case": {
+   "number": "P-09-10-25-01",
+   "name": "Noll Pointe Planned Residential Development",
+   "type": "PRD/Preliminary Plat",
+   "status": "TECH COMPLETE",
+   "description": "Noll Pointe is a proposed residential development consisting of 69 single-family lots and associated road, utility, stormwater, and open space improvements, located between NE Lincoln Road and Noll Road NE in Poulsbo. The project also includes a substantial amount of tree preservation on the west side of the property, coinciding with a Puget Sound Energy easement.",
+   "parcel": "132601-1-018-2008",
+   "address": null,
+   "submitted": "2025-09-10",
+   "approved": null,
+   "issued": null,
+   "lat": 47.74693,
+   "lng": -122.6146,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/ce667522-a749-4273-a45c-b354018122d4?_conv=1",
+   "location": "Noll Rd",
+   "pageStage": "approved"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-09-30-25-01": {
+  "case": {
+   "number": "P-09-30-25-01",
+   "name": "IRC Warehouse Site Plan and Design Review",
+   "type": "Site Plan Review",
+   "status": "OPEN",
+   "description": "Add a 3200 square foot warehouse to the existing lot.",
+   "parcel": "152601-1-071-2000",
+   "address": "20054 VIKING AVE NW",
+   "submitted": "2025-09-30",
+   "approved": null,
+   "issued": null,
+   "lat": 47.7448,
+   "lng": -122.6552,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/58b41ce2-11b5-4d11-afb3-b3680171f082?_conv=1",
+   "location": "Viking Ave",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-10-01-24-01": {
+  "case": {
+   "number": "P-10-01-24-01",
+   "name": "Sandstone Ridge PRD",
+   "type": "Preliminary Plat",
+   "status": "APPROVED",
+   "description": "PRD and Preliminary Plat for 87 lot single family detatched PRD with associated roads, utilities, open space, and stormwater infrastructure.",
+   "parcel": "132601-4-008-2004",
+   "address": null,
+   "submitted": "2024-10-01",
+   "approved": "2026-01-22",
+   "issued": null,
+   "lat": 47.73818,
+   "lng": -122.6147,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/424b24d7-3536-4c36-9ad5-b1fc0169cc12?_conv=1",
+   "location": "Noll Rd",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-09-14-26-01": {
+  "case": {
+   "number": "P-09-14-26-01",
+   "name": "Public Works Maintenance Facility",
+   "type": "Site Plan Review/Design Review/SEPA",
+   "status": "OPEN",
+   "description": "Site Plan Review for the new public works maintenance facility site.",
+   "parcel": "102601-1-007-2004",
+   "address": "22125 VIKING AVE NW",
+   "submitted": "2026-09-14",
+   "approved": null,
+   "issued": null,
+   "lat": 47.76121,
+   "lng": -122.6526,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/f2098aa2-1e61-4833-aca1-b4c5017dd0d4?_conv=1",
+   "location": "22125 Viking Ave NW",
+   "step": "Revisions requested.",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-05-19-01": {
+  "case": {
+   "number": "P-12-05-19-01",
+   "name": "Oslo Bay Apartments (Edward Rose)",
+   "type": "Site Plan Review",
+   "status": "APPROVED",
+   "description": "Oslo Bay Apartments includes 13 buildings with two different building types and a Club House at the intersection of SR 305 and Bond Road with development of Vetter Road and connection to Viking Avenue.  Maximum units 464.",
+   "parcel": "112601-3-008-2008",
+   "address": null,
+   "submitted": "2019-12-05",
+   "approved": "2022-09-01",
+   "issued": null,
+   "lat": 47.75549,
+   "lng": -122.6464,
+   "location": "SR 305/Bond/Viking",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-01-27-26-01": {
+  "case": {
+   "number": "P-01-27-26-01",
+   "name": "Viking Commercial Center",
+   "type": "Binding Site Plan and SEPA",
+   "status": "TECH COMPLETE",
+   "description": "Add 3 new buildings and subdivide property into 4 lots and two access tracts using the Binding Site Plan process. New buildings total approximately 15,000 square feet. Site improvements include outdoor seating area, parking, utility, and landscaping. One building includes a drive through lane. Buildings at back of lot will remain. Building near Viking Avenue will be removed.",
+   "parcel": "152601-4-023-2003",
+   "address": "19647 VIKING AVE NW",
+   "submitted": "2026-01-27",
+   "approved": null,
+   "issued": null,
+   "lat": 47.74128,
+   "lng": -122.6591,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/3dd30b0d-39b2-4d61-b7f4-b3df013229a7?_conv=1",
+   "step": "Revisions received, under review.",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-26-26-01": {
+  "case": {
+   "number": "P-06-26-26-01",
+   "name": "Suquamish CARE Center CUP, MSPR and Design Review",
+   "type": "Conditional Use Permit, Minor Site Plan Review, Design Review",
+   "status": "TECH COMPLETE",
+   "description": "",
+   "parcel": "142601-3-081-2005",
+   "address": "19950 7TH AVE NE",
+   "submitted": "2026-06-26",
+   "approved": null,
+   "issued": null,
+   "lat": 47.74403,
+   "lng": -122.6395,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/d8133823-af22-4616-b52c-b45d0138ed5f?_conv=1",
+   "step": "Hearing Examiner Public Hearing held 12/3/26. Awaiting decision.",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-11-10-22-01": {
+  "case": {
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/52287f96-20a6-4c75-8899-af49015c21e8?_conv=1",
+   "name": "Audrey Estates",
+   "location": "Johnson Parkway",
+   "type": "Preliminary Plat",
+   "pageStage": "approved",
+   "number": "P-11-10-22-01"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-04-26-01": {
+  "case": {
+   "number": "P-06-04-26-01",
+   "name": "Poulsbo Middle School Site Improvements",
+   "type": "Site Plan Review/Design Review/SEPA",
+   "status": "OPEN",
+   "description": "Site improvements including grind and overlay of a portion of existing paving, replacing existing cinder track surface with rubberized track, and a new detention pond.",
+   "parcel": "242601-2-011-2000",
+   "address": "2003 NE HOSTMARK ST",
+   "submitted": "2026-06-04",
+   "approved": null,
+   "issued": null,
+   "lat": 47.73166,
+   "lng": -122.6216,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/364f4587-ce53-43df-9d66-b45f0154ab5c?_conv=1",
+   "step": "Request for Revisions sent 8/25",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-05-26-26-01": {
+  "case": {
+   "number": "P-05-26-26-01",
+   "name": "The Nøra & Valari Residences",
+   "type": "Site Plan Review/Design Review/SEPA",
+   "status": "TECH COMPLETE",
+   "description": "The project will consist of two multifamily buildings. The west parcel (The Nøra) will be an 82,833 sf building over 4 stories with 40 residential units and 1400 sf of commercial space in the NW corner. The building will include 2 levels of underbuilding parking, a landscaped forecourt along Jensen and several resident amenities including a gym, club room and roof deck.  The east parcel (Valari) will contain a 4 story, 89,334 sf residential building with 44 units (of which 22 are ADUs), underbuilding parking, resident storage and amenities including a gym, club room, secured e-bike parking/charging and a pocket park at the north end of the building.",
+   "parcel": "142601-3-138-2008",
+   "address": null,
+   "submitted": "2026-05-26",
+   "approved": null,
+   "issued": null,
+   "lat": 47.73834,
+   "lng": -122.6463,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/bd0c5410-1710-485b-b0eb-b456011776ea?_conv=1",
+   "step": "Request for Revisions sent 7/10. Stormwater Peer Review sent 9/17. Request for 90-day extension – revisions due 3/17/27.",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-20-25-01": {
+  "case": {
+   "number": "P-06-20-25-01",
+   "name": "PERC Phase I",
+   "type": "Site Plan Review",
+   "status": "APPROVED",
+   "description": "The PERC Phase I project proposes the initial development of the Poulsbo Event and Recreation Center, a public recreational facility intended to serve both local community needs and regional sports events. Phase I will be located on two parcels totaling approximately 7.27 acres, zoned Park and Business Park, and includes the construction of two synthetic turf athletic fields with LED lighting, pickleball courts, a basketball/multi-use court, a playground, a walking/jogging loop, picnic shelters, restrooms, and a parking lot with 93 spaces. While the weekday parking demand is expected to be met on-site, the City anticipates weekend overflow during tournaments and is pursuing shared parking agreements with nearby properties, including Olympic College. The project includes stormwater detention tied to an existing regional facility, pedestrian connections, and CPTED-informed design. Phase I does not include indoor facilities, which are expected in future phases.",
+   "parcel": "102601-2-067-2009",
+   "address": "1135 NW RELIANCE ST",
+   "submitted": "2025-06-20",
+   "approved": "2026-04-28",
+   "issued": null,
+   "lat": 47.76352,
+   "lng": -122.6644,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/defe3ab1-bf3b-459c-800e-b302010b244d?_conv=1",
+   "location": "NW Reliance St",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-26-25-01": {
+  "case": {
+   "number": "P-06-26-25-01",
+   "name": "Valvoline Instant Oil Change",
+   "type": "Site Plan Review",
+   "status": "APPROVED",
+   "description": "Converting the empty lot into a Valvoline instant oil change, drive through oil change.",
+   "parcel": "102601-4-045-2002",
+   "address": "21245 OLHAVA WAY NW",
+   "submitted": "2025-06-26",
+   "approved": "2025-11-17",
+   "issued": null,
+   "lat": 47.75581,
+   "lng": -122.66,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/0aedf720-2888-48e9-bbfa-b30801745bc8?_conv=1",
+   "location": "Reliance St/Quickstep Ct",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-07-24-24-02": {
+  "case": {
+   "number": "P-07-24-24-02",
+   "name": "Kitsap Transit North Base Maintenance Facility CUP & SPR",
+   "type": "Site Plan Review",
+   "status": "TECH COMPLETE",
+   "description": "Commercial Remodel & New Construction",
+   "parcel": "102601-1-004-2007",
+   "address": "21711 VETTER RD NE",
+   "submitted": "2024-07-24",
+   "approved": null,
+   "issued": null,
+   "lat": 47.76022,
+   "lng": -122.6505
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-12-21-23-01": {
+  "case": {
+   "number": "P-12-21-23-01",
+   "name": "AKTIV Mixed Used Building",
+   "type": "Site Plan Review",
+   "status": "APPROVED",
+   "description": "The Aktiv project will be a 4 story, over basement, mixed use building of approximately 40,634 total square feet. The building will consist of basement parking with 29 stalls, (10) 1st floor commerical / short term lease units. Floors 2-4 will have 34 residential market rate apartment units throughout. There is a surface parking lot to the north with 24 stalls, bringing the total parking count to 53 stalls.",
+   "parcel": "232601-1-093-2004",
+   "address": "18681 STATE HWY 305 NE",
+   "submitted": "2023-12-21",
+   "approved": "2024-12-17",
+   "issued": null,
+   "lat": 47.732,
+   "lng": -122.6376,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/7e3f0c51-587c-4479-bd2b-b0df01476a03?_conv=1",
+   "location": "SR 305 and Harrison",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-06-20-25-03": {
+  "case": {
+   "number": "P-06-20-25-03",
+   "name": "Pinnacle at Liberty Bay Planned Residential Development and Prelminary Subdivision",
+   "type": "Preliminary Subdivision/Planned Residential Development/Critical Areas Review/SEPA",
+   "status": "TECH COMPLETE",
+   "description": "Residential subdivision comprising 138 detached single-family lots. Proposed improvements include domestic water, sanitary sewer, public roads, utility services, open space, recreational amenities, pedestrian trails, and stormwater management facilities. The roughly 41-acre site is located north of SR 305 and will be developed in phases. Several types of critical areas are present on the property, including wetlands, streams, and associated buffers. Access is planned from NE Crystallia Court and Sunrise Ridge Avenue NE.",
+   "parcel": "242601-3-005-2006",
+   "address": "17505 SUNRISE RIDGE AVE NE",
+   "submitted": "2025-06-20",
+   "approved": null,
+   "issued": null,
+   "lat": 47.72323,
+   "lng": -122.623,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/510a72c8-d9af-4093-b102-b3030009a343?_conv=1",
+   "step": "Planning Commision Findings of Fact, Conclusion, and Recommendations Consolidated SEPA Appeal and Open Record Public Hearing – January 15, 2027",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-07-15-24-01": {
+  "case": {
+   "number": "P-07-15-24-01",
+   "name": "Olympic Overlook",
+   "type": "Preliminary Plat",
+   "status": "NOD ISSUED",
+   "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
+   "parcel": "132601-3-001-2003",
+   "address": "2000 NE LAURIE VEI LOOP & 2001 NE LAURIE VEI LOOP",
+   "submitted": "2024-07-15",
+   "approved": "2025-03-13",
+   "issued": null,
+   "lat": 47.74293,
+   "lng": -122.6244,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9ac5c04d-67a7-4cf0-bbf5-b1ae011862ce?_conv=1",
+   "location": "NE Laurie Vei Loop",
+   "pageStage": "construction"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-08-15-24-01": {
+  "case": {
+   "number": "P-08-15-24-01",
+   "name": "Westry Unit Lot",
+   "type": "Preliminary Subdivision",
+   "status": "APPROVED",
+   "description": "Unit Lot of existing approved site plan",
+   "parcel": "102601-2-066-2000",
+   "address": null,
+   "submitted": "2024-08-15",
+   "approved": "2025-02-18",
+   "issued": null,
+   "lat": 47.76095,
+   "lng": -122.6646
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-05-28-26-01": {
+  "case": {
+   "number": "P-05-28-26-01",
+   "name": "Vinland Elementary School Site Improvements",
+   "type": "Minor Site Plan Review",
+   "status": "TECH COMPLETE",
+   "description": "Site improvements including new vehicular drop-off, site fencing, and accessible path to connect building to fields.",
+   "parcel": "092601-1-015-2007",
+   "address": "22104 RHODODENDRON LN NW",
+   "submitted": "2026-05-28",
+   "approved": null,
+   "issued": null,
+   "lat": 47.76363,
+   "lng": -122.6731
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-07-09-26-01": {
+  "case": {
+   "number": "P-07-09-26-01",
+   "name": "Home2 Suites SPR",
+   "type": "Site Plan Review/Design Review/SEPA",
+   "status": "OPEN",
+   "description": "Located east of NW Olympic College Way and north of Dauntless Drive NW, within the College Marketplace area of Poulsbo. .\nLocated in the NE quarter of Section 10, Township 26N, Range 1 E. This proposal is for a new-build Home2 Suites hotel. The proposed building will be 66,968 square feet, 3-stories, and house 102 guest rooms. Amenities include an indoor pool, fitness room, breakfast area, and meeting spaces.",
+   "parcel": "102601-1-028-2009",
+   "address": null,
+   "submitted": "2026-07-09",
+   "approved": null,
+   "issued": null,
+   "lat": 47.76192,
+   "lng": -122.6582,
+   "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/b9bc45de-b583-4e4a-98f0-b482015bf1cd?_conv=1",
+   "step": "Revisions requested 9/9.",
+   "pageStage": "applied"
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ },
+ "P-02-06-26-01": {
+  "case": {
+   "number": "P-02-06-26-01",
+   "name": "Dauntless Townhomes SPR, CUP and ULS",
+   "type": "Site Plan Review",
+   "status": "OPEN",
+   "description": "Eight Duplex Site Plan to be broken up via Unit Lot",
+   "parcel": "102601-1-042-2001",
+   "address": "21900 DAUNTLESS DR NW",
+   "submitted": "2026-02-06",
+   "approved": null,
+   "issued": null,
+   "lat": 47.76255,
+   "lng": -122.6572
+  },
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-22"
+ }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitsap Housing Tracker</title>
+<meta name="description" content="Map of housing projects in Kitsap County, WA: how many homes are applied for, approved, under construction and complete, from public permit records.">
+<meta property="og:title" content="Kitsap Housing Tracker">
+<meta property="og:description" content="Where new homes are being planned and built in Kitsap County, from public permit records.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='8' fill='%235b2f86'/%3E%3Ccircle cx='22' cy='20' r='6' fill='%23c98a1b'/%3E%3Ccircle cx='21' cy='8' r='4' fill='%230b2545'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Kitsap Housing Tracker</h1>
+    <p>Where new homes are being planned and built in Kitsap County</p>
+  </div>
+  <div class="summary">
+  <div class="since">
+    <label for="since" title="Projects in progress at any point since this date: everything not yet finished, plus projects completed since then. Projects that stalled before the date are left out.">Active since <span aria-hidden="true">ⓘ</span></label>
+    <select id="since" title="Projects in progress at any point since this date: everything not yet finished, plus projects completed since then. Projects that stalled before the date are left out.">
+      <option value="">All data</option>
+      <option value="12m">Last 12 months</option>
+      <option value="24m">Last 2 years</option>
+    </select>
+  </div>
+  <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="panel" id="panel">
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search name, address, permit #" aria-label="Search projects">
+      <div class="row">
+        <label>Area
+          <select id="area"><option value="">All areas</option></select>
+        </label>
+        <label>Type
+          <select id="kind"><option value="">All types</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Sort
+          <select id="sort">
+            <option value="units">Most homes</option>
+            <option value="recent">Recently active</option>
+            <option value="stage">Furthest along</option>
+            <option value="filed">Newest filing</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="singles"> Include single houses &amp; ADUs</label>
+      </div>
+      <label class="check"><input type="checkbox" id="inview"> Only list what's in map view</label>
+      <div class="legend" id="legend" role="group" aria-label="Filter by stage"></div>
+      <p class="legend-note">Circle size = number of homes. Hollow ring = home count unknown.</p>
+    </section>
+    <section class="list" id="list" aria-label="Projects"></section>
+    <section class="detail" id="detail" hidden></section>
+  </aside>
+  <div class="map" id="map"></div>
+</main>
+
+<footer class="foot">
+  <span id="built"></span>
+  · Data: <a href="https://kitsap-od-kitcowa.hub.arcgis.com/" target="_blank" rel="noopener">Kitsap County open data</a> (DCD permits, 2020+),
+  <a href="https://poulsbo.gov/land-use-applications/" target="_blank" rel="noopener">City of Poulsbo land-use applications</a>
+  · Bremerton, Port Orchard &amp; Bainbridge Island <em>not yet included</em> (shaded)
+  · Basemap © <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+  · Inspired by <a href="https://projects.spokanerising.com" target="_blank" rel="noopener">Spokane Rising</a>
+</footer>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
