@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-23T00:12:09+00:00",
+ "builtAt": "2026-12-23T19:34:45+00:00",
  "stages": [
   {
    "id": "applied",
@@ -21172,44 +21172,6 @@
    "source": "Kitsap County DCD"
   },
   {
-   "id": "poulsbo-cedar-view-at-glennwood-p-11-04-25-02",
-   "name": "Cedar View at Glennwood",
-   "kind": "Subdivision",
-   "units": 22,
-   "stage": "approved",
-   "stalledFrom": null,
-   "review": null,
-   "completed": null,
-   "address": "NW Swenson Ct.",
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.7658,
-   "lng": -122.6672,
-   "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
-   "applicant": null,
-   "firstFiled": "2025-11-04",
-   "lastActivity": "2025-11-04",
-   "cityStep": null,
-   "permits": [
-    {
-     "number": "P-11-04-25-02",
-     "type": "PRD/Preliminary Plat",
-     "status": "Open",
-     "stage": "approved",
-     "units": 22,
-     "submitted": "2025-11-04",
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
    "id": "poulsbo-olympic-overlook-p-07-15-24-01",
    "name": "Olympic Overlook",
    "kind": "Subdivision",
@@ -21242,6 +21204,44 @@
      "tco": null,
      "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9ac5c04d-67a7-4cf0-bbf5-b1ae011862ce?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
+   "id": "poulsbo-cedar-view-at-glennwood-p-11-04-25-02",
+   "name": "Cedar View at Glennwood",
+   "kind": "Subdivision",
+   "units": 22,
+   "stage": "approved",
+   "stalledFrom": null,
+   "review": null,
+   "completed": null,
+   "address": "NW Swenson Ct.",
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.7658,
+   "lng": -122.6672,
+   "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
+   "applicant": null,
+   "firstFiled": "2025-11-04",
+   "lastActivity": "2025-11-04",
+   "cityStep": null,
+   "permits": [
+    {
+     "number": "P-11-04-25-02",
+     "type": "PRD/Preliminary Plat",
+     "status": "Open",
+     "stage": "approved",
+     "units": 22,
+     "submitted": "2025-11-04",
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
      "noa": null
     }
    ],
@@ -26802,8 +26802,8 @@
   },
   {
    "id": "krecker-24-00323",
-   "name": "Duplex",
-   "kind": "Duplex",
+   "name": "ADU",
+   "kind": "ADU",
    "units": 3,
    "stage": "complete",
    "stalledFrom": null,
@@ -28475,8 +28475,8 @@
   },
   {
    "id": "jankowski-25-03896",
-   "name": "Duplex",
-   "kind": "Duplex",
+   "name": "Jankowski",
+   "kind": "Subdivision",
    "units": 2,
    "stage": "construction",
    "stalledFrom": null,
@@ -28488,7 +28488,7 @@
    "zoneName": "Urban Restricted",
    "lat": 47.618828,
    "lng": -122.644019,
-   "description": "Final Short Plat for 2 Lots #7461",
+   "description": "JANKOWSKI - Final Short Plat for 2 Lots #7461",
    "applicant": null,
    "firstFiled": "2025-10-09",
    "lastActivity": "2026-05-21",
@@ -28503,7 +28503,7 @@
      "issued": "2026-02-04",
      "finaled": "2026-02-04",
      "tco": null,
-     "description": "Final Short Plat for 2 Lots #7461",
+     "description": "JANKOWSKI - Final Short Plat for 2 Lots #7461",
      "url": "https://co-kitsap-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/0bd35a02-02c6-431f-8a08-a048010c9554?_conv=1",
      "noa": "https://www.kitsapgov.com/dcd/NOA/25-03896.pdf"
     },
@@ -28517,7 +28517,7 @@
      "issued": "2026-05-21",
      "finaled": null,
      "tco": null,
-     "description": "New One Level Duplex with attached Garages",
+     "description": "JANKOWSKI - New One Level Duplex with attached Garages",
      "url": "https://co-kitsap-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/0a452ce0-acd3-4a37-96c3-b40c002112da?_conv=1",
      "noa": "https://www.kitsapgov.com/dcd/NOA/26-01251.pdf"
     }
@@ -80325,44 +80325,6 @@
    "source": "Kitsap County DCD"
   },
   {
-   "id": "poulsbo-audrey-estates-p-11-10-22-01",
-   "name": "Audrey Estates",
-   "kind": "Subdivision",
-   "units": null,
-   "stage": "approved",
-   "stalledFrom": null,
-   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
-   "completed": null,
-   "address": "Johnson Parkway",
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.723994,
-   "lng": -122.620171,
-   "description": "",
-   "applicant": null,
-   "firstFiled": null,
-   "lastActivity": null,
-   "cityStep": null,
-   "permits": [
-    {
-     "number": "P-11-10-22-01",
-     "type": "Preliminary Plat",
-     "status": "Approved",
-     "stage": "approved",
-     "units": null,
-     "submitted": null,
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/52287f96-20a6-4c75-8899-af49015c21e8?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
    "id": "poulsbo-viking-townhones-p-11-10-26-03",
    "name": "Viking Townhones",
    "kind": "Townhomes",
@@ -80395,6 +80357,44 @@
      "tco": null,
      "description": "",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
+   "id": "poulsbo-audrey-estates-p-11-10-22-01",
+   "name": "Audrey Estates",
+   "kind": "Subdivision",
+   "units": null,
+   "stage": "approved",
+   "stalledFrom": null,
+   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
+   "completed": null,
+   "address": "Johnson Parkway",
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.723994,
+   "lng": -122.620171,
+   "description": "",
+   "applicant": null,
+   "firstFiled": null,
+   "lastActivity": null,
+   "cityStep": null,
+   "permits": [
+    {
+     "number": "P-11-10-22-01",
+     "type": "Preliminary Plat",
+     "status": "Approved",
+     "stage": "approved",
+     "units": null,
+     "submitted": null,
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/52287f96-20a6-4c75-8899-af49015c21e8?_conv=1",
      "noa": null
     }
    ],
