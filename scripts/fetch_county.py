@@ -17,6 +17,7 @@ Stdlib only.
 """
 import csv
 import json
+import os
 import math
 import re
 import sys
@@ -433,7 +434,13 @@ def main():
         import fetch_poulsbo
         projects += fetch_poulsbo.run(today)
     except Exception as err:  # noqa: BLE001
-        print(f"warning: Poulsbo skipped: {err}", file=sys.stderr)
+        # Keep yesterday's Poulsbo projects rather than dropping them from the map.
+        previous = json.loads(OUT.read_text())["projects"] if OUT.exists() else []
+        kept = [p for p in previous if p.get("area") == "City of Poulsbo"]
+        projects += kept
+        print(f"warning: Poulsbo fetch failed ({err}); kept {len(kept)} projects from the last run", file=sys.stderr)
+        if "GITHUB_ACTIONS" in os.environ:
+            print(f"::warning title=Poulsbo fetch failed::{err}")
     apply_overrides(projects)
     projects.sort(key=lambda p: -(p["units"] or 0))
     out = {

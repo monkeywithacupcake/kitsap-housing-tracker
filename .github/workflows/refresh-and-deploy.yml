@@ -21,6 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -40,6 +41,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/projects.json data/city_limits.geojson data/poulsbo_seen.json data/review.csv
           git diff --cached --quiet || git commit -m "Refresh permit data $(date -u +%Y-%m-%d)"
+          git pull --rebase   # in case you pushed while this was running
           git push
 
       - name: Assemble site
