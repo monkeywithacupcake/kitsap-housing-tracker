@@ -13,9 +13,17 @@ const fmt = (n) => (n == null ? "?" : n.toLocaleString());
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const stageLabel = (p) => p.stage === "stalled" && p.stalledFrom ? `Stalled after ${p.stalledFrom === "applied" ? "applying" : "approval"}` : state.stages[p.stage].label;
 
+// Light or dark follows the visitor's system setting. Light stage colors come from
+// data/projects.json; these brighter ones stay visible on the dark page and basemap.
+const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+const DARK_STAGE = { applied: "#e3b04b", approved: "#e8743f", construction: "#ab8ee6", complete: "#5fa8f0", stalled: "#8f8a82" };
+const stageColor = (s) => (darkQuery.matches && DARK_STAGE[s.id]) || s.color;
+const basemap = () => `https://tiles.openfreemap.org/styles/${darkQuery.matches ? "dark" : "positron"}`;
+const setStageVars = () => state.data.stages.forEach((s) => document.documentElement.style.setProperty(`--stage-${s.id}`, stageColor(s)));
+
 const map = new maplibregl.Map({
   container: "map",
-  style: "https://tiles.openfreemap.org/styles/positron",
+  style: basemap(),
   center: [-122.69, 47.655], zoom: 12.3,
   attributionControl: { compact: true },
 });
@@ -31,6 +39,7 @@ Promise.all([
 function init(data, cities) {
   state.data = data;
   data.stages.forEach((s) => (state.stages[s.id] = s));
+  setStageVars();
   $("built").textContent = `Updated ${new Date(data.builtAt).toLocaleDateString()}`;
 
   const areas = [...new Set(data.projects.map((p) => p.area).filter(Boolean))].sort((a, b) =>
@@ -51,7 +60,7 @@ function init(data, cities) {
   $("kind").innerHTML += kinds.map((k) => `<option>${esc(k)}</option>`).join("");
 
   $("legend").innerHTML = data.stages.map((s) =>
-    `<button type="button" data-stage="${s.id}" aria-pressed="true"><span class="dot" style="background:${s.color};color:${s.color}"></span>${esc(s.label)}</button>`).join("");
+    `<button type="button" data-stage="${s.id}" aria-pressed="true"><span class="dot" style="background:var(--stage-${s.id});color:var(--stage-${s.id})"></span>${esc(s.label)}</button>`).join("");
   $("legend").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     const id = b.dataset.stage;
@@ -60,33 +69,18 @@ function init(data, cities) {
     render();
   });
 
-  // Cities run their own permit systems: shade them as "not yet tracked".
-  map.addSource("cities", { type: "geojson", data: cities });
-  const PARTIAL = { Poulsbo: "land-use cases only" }; // cities with some coverage
-  cities.features.forEach((f) => (f.properties.note = PARTIAL[f.properties.name] || "not yet tracked"));
-  map.addLayer({ id: "cities-fill", type: "fill", source: "cities",
-    paint: { "fill-color": "#9aa3ad", "fill-opacity": ["case", ["==", ["get", "note"], "not yet tracked"], 0.18, 0.05] } });
-  map.addLayer({ id: "cities-line", type: "line", source: "cities", paint: { "line-color": "#7d8792", "line-width": 1, "line-dasharray": [3, 2] } });
-  const labels = [["Bremerton", -122.655, 47.567], ["Poulsbo", -122.643, 47.737], ["Port Orchard", -122.637, 47.527], ["Bainbridge Island", -122.53, 47.645]];
-  map.addSource("city-labels", { type: "geojson", data: { type: "FeatureCollection", features: labels.map(([name, x, y]) =>
-    ({ type: "Feature", properties: { name, note: PARTIAL[name] || "not yet tracked" }, geometry: { type: "Point", coordinates: [x, y] } })) } });
-  map.addLayer({ id: "cities-label", type: "symbol", source: "city-labels",
-    layout: { "text-field": ["concat", ["get", "name"], "\n(", ["get", "note"], ")"], "text-size": 11, "text-font": ["Noto Sans Italic"] },
-    paint: { "text-color": "#6b7480", "text-halo-color": "#fff", "text-halo-width": 1.2 } });
-
-  map.addSource("projects", { type: "geojson", data: { type: "FeatureCollection", features: [] }, promoteId: "id" });
-  const color = ["match", ["get", "stage"], ...data.stages.flatMap((s) => [s.id, s.color]), "#999"];
-  // Circle area grows with homes: radius ~ sqrt(units). Scales with zoom.
-  const base = ["case", ["==", ["get", "units"], 0], 6, ["+", 3, ["*", 1.6, ["sqrt", ["get", "units"]]]]];
-  const radius = ["interpolate", ["linear"], ["zoom"], 9, ["*", 0.45, base], 12, base, 15, ["*", 1.8, base]];
-  map.addLayer({ id: "projects", type: "circle", source: "projects",
-    paint: {
-      "circle-radius": radius,
-      "circle-color": color,
-      "circle-opacity": ["case", ["==", ["get", "units"], 0], 0, 0.78],
-      "circle-stroke-color": ["case", ["==", ["get", "units"], 0], color, "#fff"],
-      "circle-stroke-width": ["case", ["boolean", ["feature-state", "sel"], false], 3, ["==", ["get", "units"], 0], 2, 1],
-    } });
+  addMapLayers(cities);
+  // Changing the basemap drops our layers, so add them again once the new style loads.
+  darkQuery.addEventListener("change", () => {
+    setStageVars();
+    map.once("style.load", () => {
+      if (map.getSource("projects")) return; // toggled twice before the style loaded
+      addMapLayers(cities);
+      render();
+      if (state.selected) map.setFeatureState({ source: "projects", id: state.selected }, { sel: true });
+    });
+    map.setStyle(basemap(), { diff: false });
+  });
 
   const pop = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
   map.on("mousemove", "projects", (e) => {
@@ -106,6 +100,37 @@ function init(data, cities) {
   const fromHash = decodeURIComponent(location.hash.slice(1));
   render();
   if (fromHash && byId(fromHash)) select(fromHash); else fitArea();
+}
+
+function addMapLayers(cities) {
+  const dark = darkQuery.matches;
+  // Cities run their own permit systems: shade them as "not yet tracked".
+  map.addSource("cities", { type: "geojson", data: cities });
+  const PARTIAL = { Poulsbo: "land-use cases only" }; // cities with some coverage
+  cities.features.forEach((f) => (f.properties.note = PARTIAL[f.properties.name] || "not yet tracked"));
+  map.addLayer({ id: "cities-fill", type: "fill", source: "cities",
+    paint: { "fill-color": "#9aa3ad", "fill-opacity": ["case", ["==", ["get", "note"], "not yet tracked"], 0.18, 0.05] } });
+  map.addLayer({ id: "cities-line", type: "line", source: "cities", paint: { "line-color": "#7d8792", "line-width": 1, "line-dasharray": [3, 2] } });
+  const labels = [["Bremerton", -122.655, 47.567], ["Poulsbo", -122.643, 47.737], ["Port Orchard", -122.637, 47.527], ["Bainbridge Island", -122.53, 47.645]];
+  map.addSource("city-labels", { type: "geojson", data: { type: "FeatureCollection", features: labels.map(([name, x, y]) =>
+    ({ type: "Feature", properties: { name, note: PARTIAL[name] || "not yet tracked" }, geometry: { type: "Point", coordinates: [x, y] } })) } });
+  map.addLayer({ id: "cities-label", type: "symbol", source: "city-labels",
+    layout: { "text-field": ["concat", ["get", "name"], "\n(", ["get", "note"], ")"], "text-size": 11, "text-font": ["Noto Sans Italic"] },
+    paint: { "text-color": dark ? "#a2a8af" : "#6b7480", "text-halo-color": dark ? "#0f1113" : "#fff", "text-halo-width": 1.2 } });
+
+  map.addSource("projects", { type: "geojson", data: { type: "FeatureCollection", features: [] }, promoteId: "id" });
+  const color = ["match", ["get", "stage"], ...state.data.stages.flatMap((s) => [s.id, stageColor(s)]), "#999"];
+  // Circle area grows with homes: radius ~ sqrt(units). Scales with zoom.
+  const base = ["case", ["==", ["get", "units"], 0], 6, ["+", 3, ["*", 1.6, ["sqrt", ["get", "units"]]]]];
+  const radius = ["interpolate", ["linear"], ["zoom"], 9, ["*", 0.45, base], 12, base, 15, ["*", 1.8, base]];
+  map.addLayer({ id: "projects", type: "circle", source: "projects",
+    paint: {
+      "circle-radius": radius,
+      "circle-color": color,
+      "circle-opacity": ["case", ["==", ["get", "units"], 0], 0, 0.78],
+      "circle-stroke-color": ["case", ["==", ["get", "units"], 0], color, "#fff"],
+      "circle-stroke-width": ["case", ["boolean", ["feature-state", "sel"], false], 3, ["==", ["get", "units"], 0], 2, 1],
+    } });
 }
 
 const byId = (id) => state.data.projects.find((p) => p.id === id);
@@ -151,7 +176,7 @@ function filtered() {
 
 function render() {
   const ps = filtered();
-  map.getSource("projects").setData({ type: "FeatureCollection", features: ps
+  map.getSource("projects")?.setData({ type: "FeatureCollection", features: ps
     .slice().sort((a, b) => (b.units || 0) - (a.units || 0)) // big circles underneath
     .map((p) => ({ type: "Feature", geometry: { type: "Point", coordinates: [p.lng, p.lat] },
       properties: { id: p.id, stage: p.stage, units: p.units || 0 } })) });
@@ -167,7 +192,7 @@ function renderStats(ps) {
     `<div class="stat"><b>${fmt(total)}</b><span>homes ${state.since ? "active " : ""}${esc(periodPhrase(ps))} · ${fmt(ps.length)} project${ps.length === 1 ? "" : "s"}</span></div>` +
     `<div class="stat"><b>${fmt(pipeline)}</b><span>in permit pipeline</span></div>` +
     STAGE_ORDER.filter((s) => s !== "applied" && s !== "approved").map((s) =>
-      `<div class="stat"><b>${fmt(by[s] || 0)}</b><span><i class="dot" style="background:${state.stages[s].color}"></i>${
+      `<div class="stat"><b>${fmt(by[s] || 0)}</b><span><i class="dot" style="background:var(--stage-${s})"></i>${
         esc(s === "complete" && state.since ? `Completed ${periodPhrase(ps)}` : state.stages[s].label)}</span></div>`).join("");
 }
 
@@ -185,7 +210,7 @@ function renderList(ps) {
   const shown = ps.slice(0, 400);
   $("list").innerHTML = `<div class="count">${fmt(ps.length)} projects${ps.length > shown.length ? ` (showing ${shown.length})` : ""}</div>` +
     shown.map((p) => `<div class="item" tabindex="0" data-id="${esc(p.id)}">
-      <span class="dot" style="background:${state.stages[p.stage].color}"></span>
+      <span class="dot" style="background:var(--stage-${p.stage})"></span>
       <div><h3>${esc(p.name)}</h3><p>${esc(p.kind)} · ${esc(stageLabel(p))}${p.review ? " · <b title='Status unclear'>⚑ check</b>" : ""}${p.address ? " · " + esc(p.address) : ""}</p></div>
       <div class="units">${fmt(p.units)}<small>homes</small></div></div>`).join("");
 }
@@ -203,7 +228,7 @@ function select(id) {
   const d = $("detail");
   d.innerHTML = `<button class="back" type="button">← Back to list</button>
     <h2>${esc(p.name)}</h2>
-    <span class="pill" style="background:${s.color}">${esc(stageLabel(p))}</span>
+    <span class="pill" style="background:var(--stage-${s.id})">${esc(stageLabel(p))}</span>
     <dl>
       <dt>Homes</dt><dd>${p.units == null ? "Unknown" : fmt(p.units)}</dd>
       <dt>Type</dt><dd>${esc(p.kind)}</dd>
