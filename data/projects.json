@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-27T18:28:19+00:00",
+ "builtAt": "2026-12-28T23:20:41+00:00",
  "stages": [
   {
    "id": "applied",
@@ -4860,7 +4860,7 @@
    "applicant": null,
    "firstFiled": "2025-06-20",
    "lastActivity": "2025-06-20",
-   "cityStep": "Planning Commision Findings of Fact, Conclusion, and Recommendations Consolidated SEPA Appeal and Open Record Public Hearing \u2013 January 15, 2027",
+   "cityStep": "Consolidated SEPA Appeal and Open Record Public Hearing \u2013 January 15, 2027",
    "permits": [
     {
      "number": "P-06-20-25-03",
@@ -21172,44 +21172,6 @@
    "source": "Kitsap County DCD"
   },
   {
-   "id": "poulsbo-olympic-overlook-p-07-15-24-01",
-   "name": "Olympic Overlook",
-   "kind": "Subdivision",
-   "units": 22,
-   "stage": "construction",
-   "stalledFrom": null,
-   "review": null,
-   "completed": null,
-   "address": "2000 NE LAURIE VEI LOOP & 2001 NE LAURIE VEI LOOP",
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.74293,
-   "lng": -122.6244,
-   "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
-   "applicant": null,
-   "firstFiled": "2024-07-15",
-   "lastActivity": "2025-03-13",
-   "cityStep": null,
-   "permits": [
-    {
-     "number": "P-07-15-24-01",
-     "type": "Preliminary Plat",
-     "status": "Nod Issued",
-     "stage": "construction",
-     "units": 22,
-     "submitted": "2024-07-15",
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9ac5c04d-67a7-4cf0-bbf5-b1ae011862ce?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
    "id": "poulsbo-cedar-view-at-glennwood-p-11-04-25-02",
    "name": "Cedar View at Glennwood",
    "kind": "Subdivision",
@@ -21242,6 +21204,44 @@
      "tco": null,
      "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
+   "id": "poulsbo-olympic-overlook-p-07-15-24-01",
+   "name": "Olympic Overlook",
+   "kind": "Subdivision",
+   "units": 22,
+   "stage": "construction",
+   "stalledFrom": null,
+   "review": null,
+   "completed": null,
+   "address": "2000 NE LAURIE VEI LOOP & 2001 NE LAURIE VEI LOOP",
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.74293,
+   "lng": -122.6244,
+   "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
+   "applicant": null,
+   "firstFiled": "2024-07-15",
+   "lastActivity": "2025-03-13",
+   "cityStep": null,
+   "permits": [
+    {
+     "number": "P-07-15-24-01",
+     "type": "Preliminary Plat",
+     "status": "Nod Issued",
+     "stage": "construction",
+     "units": 22,
+     "submitted": "2024-07-15",
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9ac5c04d-67a7-4cf0-bbf5-b1ae011862ce?_conv=1",
      "noa": null
     }
    ],
