@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-28T23:20:41+00:00",
+ "builtAt": "2026-12-29T20:45:55+00:00",
  "stages": [
   {
    "id": "applied",
@@ -80325,44 +80325,6 @@
    "source": "Kitsap County DCD"
   },
   {
-   "id": "poulsbo-viking-townhones-p-11-10-26-03",
-   "name": "Viking Townhones",
-   "kind": "Townhomes",
-   "units": null,
-   "stage": "applied",
-   "stalledFrom": null,
-   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
-   "completed": null,
-   "address": null,
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.756482,
-   "lng": -122.653839,
-   "description": "",
-   "applicant": null,
-   "firstFiled": null,
-   "lastActivity": null,
-   "cityStep": "Counter complete, under review.",
-   "permits": [
-    {
-     "number": "P-11-10-26-03",
-     "type": "Site Plan Review, Unit Lot Subdivision and SEPA",
-     "status": "Under review",
-     "stage": "applied",
-     "units": null,
-     "submitted": null,
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
    "id": "poulsbo-audrey-estates-p-11-10-22-01",
    "name": "Audrey Estates",
    "kind": "Subdivision",
@@ -80395,6 +80357,44 @@
      "tco": null,
      "description": "",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/52287f96-20a6-4c75-8899-af49015c21e8?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
+   "id": "poulsbo-viking-townhones-p-11-10-26-03",
+   "name": "Viking Townhones",
+   "kind": "Townhomes",
+   "units": null,
+   "stage": "applied",
+   "stalledFrom": null,
+   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
+   "completed": null,
+   "address": null,
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.756482,
+   "lng": -122.653839,
+   "description": "",
+   "applicant": null,
+   "firstFiled": null,
+   "lastActivity": null,
+   "cityStep": "Notice of Application Issued 12/29/26.",
+   "permits": [
+    {
+     "number": "P-11-10-26-03",
+     "type": "Site Plan Review, Unit Lot Subdivision and SEPA",
+     "status": "Under review",
+     "stage": "applied",
+     "units": null,
+     "submitted": null,
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
      "noa": null
     }
    ],
