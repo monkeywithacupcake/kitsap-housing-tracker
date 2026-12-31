@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-30T20:13:07+00:00",
+ "builtAt": "2026-12-31T20:30:22+00:00",
  "stages": [
   {
    "id": "applied",
@@ -28475,8 +28475,8 @@
   },
   {
    "id": "jankowski-25-03896",
-   "name": "Jankowski",
-   "kind": "Subdivision",
+   "name": "Duplex",
+   "kind": "Duplex",
    "units": 2,
    "stage": "construction",
    "stalledFrom": null,
@@ -28488,7 +28488,7 @@
    "zoneName": "Urban Restricted",
    "lat": 47.618828,
    "lng": -122.644019,
-   "description": "JANKOWSKI - Final Short Plat for 2 Lots #7461",
+   "description": "Final Short Plat for 2 Lots #7461",
    "applicant": null,
    "firstFiled": "2025-10-09",
    "lastActivity": "2026-05-21",
@@ -28503,7 +28503,7 @@
      "issued": "2026-02-04",
      "finaled": "2026-02-04",
      "tco": null,
-     "description": "JANKOWSKI - Final Short Plat for 2 Lots #7461",
+     "description": "Final Short Plat for 2 Lots #7461",
      "url": "https://co-kitsap-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/0bd35a02-02c6-431f-8a08-a048010c9554?_conv=1",
      "noa": "https://www.kitsapgov.com/dcd/NOA/25-03896.pdf"
     },
@@ -28517,7 +28517,7 @@
      "issued": "2026-05-21",
      "finaled": null,
      "tco": null,
-     "description": "JANKOWSKI - New One Level Duplex with attached Garages",
+     "description": "New One Level Duplex with attached Garages",
      "url": "https://co-kitsap-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/0a452ce0-acd3-4a37-96c3-b40c002112da?_conv=1",
      "noa": "https://www.kitsapgov.com/dcd/NOA/26-01251.pdf"
     }
@@ -80325,6 +80325,44 @@
    "source": "Kitsap County DCD"
   },
   {
+   "id": "poulsbo-viking-townhomes-p-11-10-26-03",
+   "name": "Viking Townhomes",
+   "kind": "Townhomes",
+   "units": null,
+   "stage": "applied",
+   "stalledFrom": null,
+   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
+   "completed": null,
+   "address": null,
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.756482,
+   "lng": -122.653839,
+   "description": "",
+   "applicant": null,
+   "firstFiled": null,
+   "lastActivity": null,
+   "cityStep": "Notice of Application w/ Optional DNS Issued 12/29/26, comments due 1/12/27.",
+   "permits": [
+    {
+     "number": "P-11-10-26-03",
+     "type": "Site Plan Review, Unit Lot Subdivision and SEPA",
+     "status": "Under review",
+     "stage": "applied",
+     "units": null,
+     "submitted": null,
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
    "id": "poulsbo-audrey-estates-p-11-10-22-01",
    "name": "Audrey Estates",
    "kind": "Subdivision",
@@ -80357,44 +80395,6 @@
      "tco": null,
      "description": "",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/52287f96-20a6-4c75-8899-af49015c21e8?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
-   "id": "poulsbo-viking-townhones-p-11-10-26-03",
-   "name": "Viking Townhones",
-   "kind": "Townhomes",
-   "units": null,
-   "stage": "applied",
-   "stalledFrom": null,
-   "review": "The city's listing gives no home count; check the project documents in SmartGov.",
-   "completed": null,
-   "address": null,
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.756482,
-   "lng": -122.653839,
-   "description": "",
-   "applicant": null,
-   "firstFiled": null,
-   "lastActivity": null,
-   "cityStep": "Notice of Application Issued 12/29/26.",
-   "permits": [
-    {
-     "number": "P-11-10-26-03",
-     "type": "Site Plan Review, Unit Lot Subdivision and SEPA",
-     "status": "Under review",
-     "stage": "applied",
-     "units": null,
-     "submitted": null,
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/30594e6b-a1d6-4249-b0c7-b4fe0116d653?_conv=1",
      "noa": null
     }
    ],
