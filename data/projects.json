@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-31T20:30:22+00:00",
+ "builtAt": "2027-01-01T20:50:25+00:00",
  "stages": [
   {
    "id": "applied",
@@ -21172,44 +21172,6 @@
    "source": "Kitsap County DCD"
   },
   {
-   "id": "poulsbo-cedar-view-at-glennwood-p-11-04-25-02",
-   "name": "Cedar View at Glennwood",
-   "kind": "Subdivision",
-   "units": 22,
-   "stage": "approved",
-   "stalledFrom": null,
-   "review": null,
-   "completed": null,
-   "address": "NW Swenson Ct.",
-   "area": "City of Poulsbo",
-   "zone": null,
-   "zoneName": null,
-   "lat": 47.7658,
-   "lng": -122.6672,
-   "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
-   "applicant": null,
-   "firstFiled": "2025-11-04",
-   "lastActivity": "2025-11-04",
-   "cityStep": null,
-   "permits": [
-    {
-     "number": "P-11-04-25-02",
-     "type": "PRD/Preliminary Plat",
-     "status": "Open",
-     "stage": "approved",
-     "units": 22,
-     "submitted": "2025-11-04",
-     "issued": null,
-     "finaled": null,
-     "tco": null,
-     "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
-     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
-     "noa": null
-    }
-   ],
-   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
-  },
-  {
    "id": "poulsbo-olympic-overlook-p-07-15-24-01",
    "name": "Olympic Overlook",
    "kind": "Subdivision",
@@ -21242,6 +21204,44 @@
      "tco": null,
      "description": "Subdividing 5.51 acres into 22 single family residential lots utilizing lot averaging standards.",
      "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/9ac5c04d-67a7-4cf0-bbf5-b1ae011862ce?_conv=1",
+     "noa": null
+    }
+   ],
+   "source": "City of Poulsbo Planning (land-use applications page + Active Land Use map)"
+  },
+  {
+   "id": "poulsbo-cedar-view-at-glennwood-p-11-04-25-02",
+   "name": "Cedar View at Glennwood",
+   "kind": "Subdivision",
+   "units": 22,
+   "stage": "approved",
+   "stalledFrom": null,
+   "review": null,
+   "completed": null,
+   "address": "NW Swenson Ct.",
+   "area": "City of Poulsbo",
+   "zone": null,
+   "zoneName": null,
+   "lat": 47.7658,
+   "lng": -122.6672,
+   "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
+   "applicant": null,
+   "firstFiled": "2025-11-04",
+   "lastActivity": "2025-11-04",
+   "cityStep": null,
+   "permits": [
+    {
+     "number": "P-11-04-25-02",
+     "type": "PRD/Preliminary Plat",
+     "status": "Open",
+     "stage": "approved",
+     "units": 22,
+     "submitted": "2025-11-04",
+     "issued": null,
+     "finaled": null,
+     "tco": null,
+     "description": "The project proposes to subdivide approximately 5 acres of undeveloped land into 22 single family lots with associated roadways, utilities, and open space. Storm water will be managed using a detention pond and water quality vault. Roadways will provide primary access to the development via NW Swenson Court. Provided open space includes active recreation, passive recreation, vegetated open space and tree retention.",
+     "url": "https://ci-poulsbo-wa.smartgovcommunity.com/PermittingPublic/PermitLandingPagePublic/Index/745df9a0-01f2-4349-b671-b387011ec6de?_conv=1",
      "noa": null
     }
    ],
@@ -26802,8 +26802,8 @@
   },
   {
    "id": "krecker-24-00323",
-   "name": "ADU",
-   "kind": "ADU",
+   "name": "Duplex",
+   "kind": "Duplex",
    "units": 3,
    "stage": "complete",
    "stalledFrom": null,
